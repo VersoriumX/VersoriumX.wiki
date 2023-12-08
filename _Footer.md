@@ -1,0 +1,1 @@
+Decentralized Autonomous Organization Invested in Individual Liberty and Creative Independence.
